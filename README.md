@@ -1,5 +1,7 @@
 # Counter-Swarm
 
+[![CI](https://github.com/AravKaul20/counterswarm/actions/workflows/ci.yml/badge.svg)](https://github.com/AravKaul20/counterswarm/actions/workflows/ci.yml)
+
 A 3D simulation of a heterogeneous drone team defending a site against an evasive
 attacking swarm. It studies one question: when a team's own motion keeps changing
 what it can see and who it can talk to, what does each specialist role contribute?
